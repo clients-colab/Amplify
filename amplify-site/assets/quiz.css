@@ -1,0 +1,32 @@
+/* Quiz pages: additions on top of amplify.css */
+#discover{background:#fff}
+.qget{list-style:none;counter-reset:q;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+.qget li{counter-increment:q;border-top:3px solid var(--purple);padding-top:18px}
+.qget li:before{content:"0" counter(q);display:block;font-weight:800;font-size:.85rem;letter-spacing:.14em;color:var(--pink);margin-bottom:10px}
+.qget h3{margin-bottom:8px}
+.qget p{color:var(--mute)}
+.qcyl{background:#faf8f5}
+.qhead{background:var(--cream);padding:64px 0 40px;text-align:center}
+.qhead h1{margin:0 auto;max-width:20ch}
+.qhead .lead{margin-left:auto;margin-right:auto}
+.qembed-wrap{background:var(--cream);padding:0 0 80px}
+.qembed{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;min-height:560px}
+.qembed iframe{display:block;width:100%;border:0;min-height:640px}
+.qph{min-height:536px;border:2px dashed var(--line);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+.qph-t{font-weight:800;color:var(--purple);font-size:1.1rem}
+.qph-s{color:var(--mute);margin-top:8px;max-width:42ch}
+.qph code{font-size:.85em;background:var(--cream);padding:1px 6px;border-radius:4px}
+.qembed-wrap .ledby{justify-content:center;margin-top:24px}
+@media(max-width:720px){
+  .qget{grid-template-columns:1fr;gap:20px;margin-top:28px}
+  .qhead{padding:40px 0 24px}
+  .qembed-wrap{padding-bottom:48px}
+  .qembed{padding:6px;border-radius:12px;min-height:0}
+  .qph{min-height:420px}
+}
+/* Slim footer */
+footer.fslim{padding:28px 0}
+footer.fslim .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 28px;font-size:.875rem;color:rgba(244,239,231,.7)}
+footer.fslim .flinks a{display:inline;margin:0;color:rgba(244,239,231,.7)}
+footer.fslim .flinks a:hover{color:#fff}
+@media(max-width:720px){footer.fslim .wrap{flex-direction:column;align-items:flex-start;gap:10px}footer.fslim{padding:24px 0}body:has(.mbar) footer.fslim{padding-bottom:88px}}
